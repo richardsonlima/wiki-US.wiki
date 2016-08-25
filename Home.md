@@ -1,6 +1,6 @@
 ### OCS Inventory
 
-[OCS Agent Install] (https://github.com/richardsonlima/wiki-pt_BR/wiki/Zimbra-MySQL-Recupera%C3%A7%C3%A3o)
+[OCS Agent Install] (https://github.com/richardsonlima/wiki-US/wiki/OCS-Agent-Install)
 
 ### License
 
