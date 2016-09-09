@@ -40,6 +40,52 @@ samba42-4.2.14                 Free SMB/CIFS and AD/DC server and client for Uni
 samba43-4.3.11_1               Free SMB/CIFS and AD/DC server and client for Unix
 samba44-4.4.5_1                Free SMB/CIFS and AD/DC server and client for Unix"
 pkg install samba44
+"The following 35 package(s) will be affected (of 0 checked):
+
+New packages to be INSTALLED:
+	samba44: 4.4.5_1
+	python27: 2.7.12
+	libffi: 3.2.1
+	indexinfo: 0.2.4
+	gettext-runtime: 0.19.8.1
+	talloc: 2.1.6
+	python2: 2_3
+	libsunacl: 1.0
+	popt: 1.16_1
+	py27-iso8601: 0.1.11
+	py27-setuptools27: 20.0
+	py27-dnspython: 1.12.0
+	openldap-client: 2.4.44
+	tevent: 0.9.28
+	ldb: 1.1.26
+	tdb: 1.3.9,1
+	gnutls: 3.4.13
+	nettle: 3.2
+	gmp: 5.1.3_3
+	ca_root_nss: 3.26
+	libtasn1: 4.8
+	trousers: 0.3.13
+	tpm-emulator: 0.7.4_1
+	p11-kit: 0.23.2
+	libidn: 1.33_1
+	libinotify: 20160505
+	gamin: 0.1.10_8
+	glib: 2.46.2
+	libiconv: 1.14_9
+	perl5: 5.20.3_15
+	pcre: 8.39
+	libarchive: 3.2.1,1
+	expat: 2.1.1_2
+	lzo2: 2.09
+	liblz4: 131
+
+Number of packages to be installed: 35
+
+The process will require 295 MiB more space.
+57 MiB to be downloaded.
+
+Proceed with this action? [y/N]: y"
+
 ```
 
 Create /etc/krb5.conf
