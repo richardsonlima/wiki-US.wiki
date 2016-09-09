@@ -27,6 +27,18 @@ pkg update
 Install Samba 4.4
 ---
 ``` bash
+pkg search samba
+"p5-Samba-LDAP-0.05_2           Manage a Samba PDC with an LDAP Backend
+p5-Samba-SIDhelper-0.0.0_3     Create SIDs based on G/UIDs
+samba-nsupdate-9.8.6_1         nsupdate utility with GSS-TSIG support
+samba-virusfilter-0.1.3_1      On-access anti-virus filter for Samba
+samba36-3.6.25_3               Free SMB and CIFS client and server for Unix
+samba36-libsmbclient-3.6.25_2  Shared lib from the samba package
+samba36-nmblookup-3.6.25       NetBIOS Name lookup tool
+samba36-smbclient-3.6.25       Samba "ftp-like" client
+samba42-4.2.14                 Free SMB/CIFS and AD/DC server and client for Unix
+samba43-4.3.11_1               Free SMB/CIFS and AD/DC server and client for Unix
+samba44-4.4.5_1                Free SMB/CIFS and AD/DC server and client for Unix"
 pkg install samba44
 ```
 
