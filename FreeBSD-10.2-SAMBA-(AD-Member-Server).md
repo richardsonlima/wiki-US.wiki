@@ -323,7 +323,7 @@ Create /usr/local/etc/smb4.conf
 	comment = Stage Area 01 Share
 	path = /samba/stagearea01
 	read only = no
-	force group = "Domain Users"
+	force group = "admins. do dom\303\255nio"
 	directory mask = 0770
 	force directory mode = 0770
 	create mask = 0660
@@ -361,4 +361,12 @@ getent passwd
 	
 getent group
 # Should return domain groups at the end of the list with 10000+ GIDs
+```
+
+Create the share location on the server 
+---
+```bash
+mkdir -p /samba/stagearea01
+chown "administrador":"admins. do dom\303\255nio" /samba/stagearea01
+chmod 0770 /samba/stagearea01
 ```
