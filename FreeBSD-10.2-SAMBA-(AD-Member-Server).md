@@ -18,6 +18,9 @@ Install the “pkg” package manager and update the repository
 ---
 ``` bash
 pkg
+" The package management tool is not yet installed on your system.
+Do you want to fetch and install it now? [y/N]: y "
+
 pkg update
 ```
 
