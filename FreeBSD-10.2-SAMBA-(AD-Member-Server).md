@@ -1,3 +1,9 @@
+Set static ip address in /etc/rc.conf:
+---
+```bash
+ifconfig_em0="inet 192.168.0.254 netmask 255.255.255.0"
+defaultrouter="192.168.0.1"
+```
 Updated system
 ---
 ``` bash
