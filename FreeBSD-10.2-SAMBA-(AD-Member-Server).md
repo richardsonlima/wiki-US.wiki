@@ -10,7 +10,6 @@ Updated system
 freebsd-update fetch
 freebsd-update install
 ```
-
 Modified /etc/sysctl.conf
 ---
 ``` bash
@@ -19,7 +18,6 @@ kern.maxfilesperproc=16384
 net.inet.tcp.sendspace=65536
 net.inet.tcp.recvspace=65536
 ```
-
 Install the “pkg” package manager and update the repository
 ---
 ``` bash
@@ -29,7 +27,6 @@ Do you want to fetch and install it now? [y/N]: y "
 
 pkg update
 ```
-
 Install Samba 4.4
 ---
 ``` bash
